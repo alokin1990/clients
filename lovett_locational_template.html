@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lovett Dental Beaumont</title>
+  <meta name="description" content="Lovett Dental Beaumont provides family, cosmetic, pediatric, and specialty dental care in Beaumont, TX. Call 409-924-8100 to schedule an appointment." />
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Courgette&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary-red: #ef3e42;
+      --dark-blue: #0b355d;
+      --light-bg: #f7f7f7;
+      --text-dark: #2f2f2f;
+      --accent-light: #e7e7e7;
+      --white: #ffffff;
+      --shadow: 0 12px 30px rgba(11, 53, 93, 0.08);
+      --radius: 18px;
+      --container: 1200px;
+      --script-font: 'Courgette', cursive;
+      --body-font: 'Inter', sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--body-font);
+      color: var(--text-dark);
+      background: var(--white);
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .beaumont-skip-link {
+      position: absolute;
+      left: 12px;
+      top: 12px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      background: var(--white);
+      color: var(--dark-blue);
+      border: 2px solid var(--primary-red);
+      font-weight: 800;
+      z-index: 999;
+      transform: translateY(-140%);
+      transition: transform 0.2s ease;
+    }
+
+    .beaumont-skip-link:focus {
+      transform: translateY(0);
+      outline: none;
+    }
+
+    img,
+    iframe {
+      max-width: 100%;
+      display: block;
+      border: 0;
+    }
+
+    .beaumont-container {
+      width: min(100% - 40px, var(--container));
+      margin: 0 auto;
+    }
+
+    .beaumont-section {
+      padding: 80px 0;
+    }
+
+    .beaumont-section-title {
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.15;
+      color: var(--dark-blue);
+      margin-bottom: 18px;
+      font-family: var(--script-font);
+      font-weight: 400;
+    }
+
+    .beaumont-section-subtitle {
+      font-size: 1rem;
+      color: #5a5a5a;
+      max-width: 720px;
+    }
+
+    .beaumont-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 52px;
+      padding: 14px 24px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      transition: 0.25s ease;
+      border: 2px solid transparent;
+    }
+
+    .beaumont-btn--primary {
+      background: var(--primary-red);
+      color: var(--white);
+    }
+
+    .beaumont-btn--primary:hover {
+      background: #d93337;
+      transform: translateY(-2px);
+    }
+
+    .beaumont-btn--secondary {
+      background: transparent;
+      color: var(--white);
+      border-color: rgba(255, 255, 255, 0.45);
+    }
+
+    .beaumont-btn--secondary:hover {
+      background: rgba(255, 255, 255, 0.12);
+      transform: translateY(-2px);
+    }
+
+    .beaumont-btn--light {
+      background: var(--white);
+      color: var(--dark-blue);
+      border-color: var(--accent-light);
+    }
+
+    .beaumont-btn--light:hover {
+      background: var(--primary-red);
+      color: var(--white);
+      border-color: var(--primary-red);
+      transform: translateY(-2px);
+    }
+
+    /* HERO */
+    .beaumont-hero {
+      position: relative;
+      min-height: 74vh;
+      display: flex;
+      align-items: center;
+      background:
+        linear-gradient(135deg, rgba(11,53,93,0.88), rgba(11,53,93,0.72)),
+        url('https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      overflow: hidden;
+    }
+
+    .beaumont-hero__overlay {
+      width: 100%;
+      padding: 100px 0 140px;
+    }
+
+    .beaumont-hero__content {
+      max-width: 850px;
+      color: var(--white);
+    }
+
+    .beaumont-eyebrow {
+      display: inline-block;
+      margin-bottom: 18px;
+      padding: 8px 14px;
+      border: 1px solid rgba(255,255,255,0.25);
+      border-radius: 999px;
+      background: rgba(255,255,255,0.08);
+      font-size: 0.9rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+
+    .beaumont-hero h1 {
+      font-size: clamp(2.6rem, 6vw, 5rem);
+      line-height: 1.05;
+      margin-bottom: 18px;
+      font-family: var(--script-font);
+      font-weight: 400;
+    }
+
+    .beaumont-hero__subtitle {
+      font-size: clamp(1rem, 2vw, 1.3rem);
+      max-width: 680px;
+      margin-bottom: 28px;
+      color: rgba(255,255,255,0.92);
+    }
+
+    .beaumont-hero__service-link {
+      color: inherit;
+      text-decoration: underline;
+      text-decoration-color: rgba(255, 255, 255, 0.55);
+      text-underline-offset: 4px;
+      text-decoration-thickness: 2px;
+    }
+
+    .beaumont-hero__service-link:hover {
+      text-decoration-color: rgba(34, 197, 94, 0.9);
+    }
+
+    .beaumont-hero__cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .beaumont-hero__highlights-wrap {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 28px;
+    }
+
+    .beaumont-hero__highlights {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px 24px;
+      list-style: none;
+      color: rgba(255,255,255,0.92);
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      padding: 0;
+      margin: 0;
+    }
+
+    .beaumont-hero__highlights li {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.98rem;
+    }
+
+    .beaumont-hero__highlights li::before {
+      content: "\2713";
+      width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      background: rgba(34, 197, 94, 0.18);
+      border: 1px solid rgba(34, 197, 94, 0.45);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #22c55e;
+      font-size: 0.95rem;
+      flex: 0 0 22px;
+    }
+
+    /* INTRO 30/70 */
+    .beaumont-intro {
+      background: var(--white);
+      padding-bottom: 35px;
+    }
+
+    .beaumont-intro__grid {
+      display: grid;
+      grid-template-columns: 45% 55%;
+      gap: 40px;
+      align-items: start;
+    }
+
+    .beaumont-intro__title {
+      padding-right: 28px;
+      border-right: 1px solid var(--accent-light);
+    }
+
+    .beaumont-intro__title h2 {
+      font-size: clamp(1.9rem, 3vw, 2.8rem);
+      line-height: 1.2;
+      color: var(--dark-blue);
+      font-family: var(--script-font);
+      font-weight: 400;
+    }
+
+    .beaumont-intro__title-main {
+      display: block;
+      color: var(--primary-red);
+    }
+
+    .beaumont-intro__title-sub {
+      display: block;
+    }
+
+    .beaumont-intro__text p {
+      font-size: 1.08rem;
+      color: #4b4b4b;
+      margin-bottom: 20px;
+    }
+
+    .beaumont-intro__text p:last-child {
+      margin-bottom: 0;
+    }
+
+    .beaumont-intro__phone {
+      display: inline-block;
+      margin-top: 6px;
+      font-weight: 800;
+      color: var(--primary-red);
+      text-decoration: none;
+    }
+
+    .beaumont-intro__phone:hover {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .beaumont-intro__schedule-link {
+      color: var(--dark-blue);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    /* SERVICES */
+    .beaumont-services {
+      background: var(--light-bg);
+    }
+
+    .beaumont-services__header {
+      margin-bottom: 34px;
+      text-align: center;
+    }
+
+    .beaumont-services__grid {
+      display: grid;
+      gap: 18px;
+    }
+
+    .beaumont-service {
+      background: var(--white);
+      border: 1px solid var(--accent-light);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .beaumont-service summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 22px 26px;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--dark-blue);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .beaumont-service summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .beaumont-service summary::after {
+      content: "+";
+      font-size: 1.6rem;
+      line-height: 1;
+      color: var(--primary-red);
+      transition: transform 0.2s ease;
+    }
+
+    .beaumont-service[open] summary::after {
+      content: "-";
+    }
+
+    .beaumont-service__content {
+      padding: 0 26px 24px;
+      border-top: 1px solid var(--accent-light);
+    }
+
+    .beaumont-service__desc {
+      padding-top: 18px;
+      color: #4b4b4b;
+      font-size: 1.02rem;
+    }
+
+    .beaumont-service__meta {
+      margin-top: 12px;
+      display: grid;
+      gap: 8px;
+      padding: 0;
+      list-style: none;
+      color: #444;
+      font-size: 0.98rem;
+    }
+
+    .beaumont-service__meta strong {
+      color: var(--dark-blue);
+    }
+
+    .beaumont-service__list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px 22px;
+      padding-top: 14px;
+    }
+
+    .beaumont-service__list li {
+      list-style: none;
+      position: relative;
+      padding-left: 18px;
+      color: #444;
+      font-size: 0.98rem;
+    }
+
+    .beaumont-service__list li::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--primary-red);
+      position: absolute;
+      left: 0;
+      top: 0.6em;
+      transform: translateY(-50%);
+    }
+
+    /* MAP + REVIEWS */
+    .beaumont-proof {
+      background: var(--white);
+    }
+
+    /* SCHEDULE */
+    .beaumont-schedule {
+      background: var(--light-bg);
+    }
+
+    .beaumont-schedule__header {
+      text-align: center;
+      margin-bottom: 34px;
+    }
+
+    .beaumont-schedule__grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 30px;
+      align-items: start;
+    }
+
+    .beaumont-card {
+      background: var(--white);
+      border: 1px solid var(--accent-light);
+      border-radius: 24px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .beaumont-card__header {
+      padding: 28px 28px 14px;
+    }
+
+    .beaumont-card__header h3 {
+      font-size: 1.7rem;
+      color: var(--dark-blue);
+      margin-bottom: 10px;
+      font-family: var(--script-font);
+      font-weight: 400;
+    }
+
+    .beaumont-card__header p {
+      color: #555;
+    }
+
+    .beaumont-form {
+      padding: 0 28px 28px;
+      display: grid;
+      gap: 14px;
+    }
+
+    .beaumont-field label {
+      display: block;
+      font-weight: 700;
+      color: var(--dark-blue);
+      margin-bottom: 6px;
+      font-size: 0.95rem;
+    }
+
+    .beaumont-field input,
+    .beaumont-field textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 14px;
+      border: 1px solid var(--accent-light);
+      font: inherit;
+      background: var(--white);
+    }
+
+    .beaumont-field textarea {
+      min-height: 110px;
+      resize: vertical;
+    }
+
+    .beaumont-form__fineprint {
+      font-size: 0.9rem;
+      color: #666;
+    }
+
+    .beaumont-form__status {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--dark-blue);
+    }
+
+    .beaumont-contact {
+      padding: 0 28px 28px;
+      display: grid;
+      gap: 14px;
+      color: #444;
+    }
+
+    .beaumont-contact strong {
+      color: var(--dark-blue);
+    }
+
+    .beaumont-contact a {
+      color: var(--dark-blue);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .beaumont-proof__grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      align-items: stretch;
+    }
+
+    .beaumont-map-card,
+    .beaumont-review-card {
+      background: var(--light-bg);
+      border: 1px solid var(--accent-light);
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      height: 100%;
+    }
+
+    .beaumont-map-card__header,
+    .beaumont-review-card__header {
+      padding: 28px 28px 14px;
+    }
+
+    .beaumont-map-card__header h3,
+    .beaumont-review-card__header h3 {
+      font-size: 1.7rem;
+      color: var(--dark-blue);
+      margin-bottom: 10px;
+      font-family: var(--script-font);
+      font-weight: 400;
+    }
+
+    .beaumont-map-card__header p,
+    .beaumont-review-card__header p {
+      color: #555;
+    }
+
+    .beaumont-map-frame {
+      min-height: 420px;
+    }
+
+    .beaumont-map-frame iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 420px;
+    }
+
+    .beaumont-review-slider {
+      position: relative;
+      padding: 14px 28px 28px;
+      min-height: 320px;
+    }
+
+    .beaumont-review {
+      display: none;
+      animation: fadeIn 0.45s ease;
+    }
+
+    .beaumont-review.active {
+      display: block;
+    }
+
+    .beaumont-review__stars {
+      color: var(--primary-red);
+      font-size: 1.4rem;
+      letter-spacing: 2px;
+      margin-bottom: 14px;
+    }
+
+    .beaumont-review__text {
+      font-size: 1.08rem;
+      color: #3f3f3f;
+      margin-bottom: 18px;
+    }
+
+    .beaumont-review__meta {
+      font-weight: 700;
+      color: var(--dark-blue);
+    }
+
+    .beaumont-review-controls {
+      display: flex;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .beaumont-review-controls button {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid var(--accent-light);
+      background: var(--white);
+      color: var(--dark-blue);
+      font-size: 1.15rem;
+      cursor: pointer;
+      transition: 0.2s ease;
+    }
+
+    .beaumont-review-controls button:hover {
+      background: var(--primary-red);
+      color: var(--white);
+      border-color: var(--primary-red);
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 992px) {
+      .beaumont-intro__grid,
+      .beaumont-proof__grid,
+      .beaumont-schedule__grid {
+        grid-template-columns: 1fr;
+      }
+
+      .beaumont-intro__title {
+        border-right: 0;
+        border-bottom: 1px solid var(--accent-light);
+        padding-right: 0;
+        padding-bottom: 20px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .beaumont-section {
+        padding: 64px 0;
+      }
+
+      .beaumont-hero {
+        min-height: auto;
+      }
+
+      .beaumont-hero__overlay {
+        padding: 80px 0 64px;
+      }
+
+      .beaumont-hero__highlights-wrap {
+        position: static;
+        margin-top: 18px;
+        pointer-events: auto;
+      }
+
+      .beaumont-service__list {
+        grid-template-columns: 1fr;
+      }
+
+      .beaumont-map-frame,
+      .beaumont-map-frame iframe {
+        min-height: 320px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <a class="beaumont-skip-link" href="#main">Skip to main content</a>
+
+  <main id="main">
+  <!-- HERO -->
+  <section class="beaumont-hero">
+    <div class="beaumont-hero__overlay">
+      <div class="beaumont-container">
+        <div class="beaumont-hero__content">
+          <p class="beaumont-eyebrow">Lovett Dental Beaumont</p>
+          <h1>Dentist in Beaumont, TX</h1>
+          <p class="beaumont-hero__subtitle">
+            Comprehensive family, <a class="beaumont-hero__service-link" href="#service-cosmetic">cosmetic</a>, <a class="beaumont-hero__service-link" href="#service-pediatric">pediatric</a>, and <a class="beaumont-hero__service-link" href="#service-specialist">specialty</a> dental care for patients in Beaumont, TX
+          </p>
+
+          <div class="beaumont-hero__cta-group">
+            <a class="beaumont-btn beaumont-btn--primary" href="#schedule-appointment">Schedule Appointment</a>
+            <a class="beaumont-btn beaumont-btn--secondary" href="tel:4099248100">Call 409-924-8100</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="beaumont-hero__highlights-wrap">
+      <div class="beaumont-container">
+        <ul class="beaumont-hero__highlights">
+          <li>Open early, late &amp; Saturdays</li>
+          <li>Insurance accepted</li>
+          <li>Payment plans available</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="beaumont-section beaumont-intro">
+    <div class="beaumont-container">
+      <div class="beaumont-intro__grid">
+        <div class="beaumont-intro__title">
+          <h2>
+            <span class="beaumont-intro__title-main">Welcome to Lovett Dental</span>
+            <span class="beaumont-intro__title-sub">Family, Pediatric, and Cosmetic Dentistry in Beaumont</span>
+          </h2>
+        </div>
+
+        <div class="beaumont-intro__text">
+          <p>
+            Our Beaumont dental team is committed to providing personalized, gentle care in a welcoming and relaxing environment. From kid-friendly family dentistry to a full range of general, cosmetic, and restorative services, Lovett Dental Beaumont focuses on preventive care to help patients achieve and maintain healthy smiles for life.
+          </p>
+          <p>
+            Whether you need a routine checkup, cavity treatment, or more advanced dental care, you can count on our experienced, compassionate, and skilled team to deliver the care you deserve. Contact Lovett Dental Beaumont today<br><a class="beaumont-intro__phone" href="tel:4099248100">409-924-8100</a> to <a class="beaumont-intro__schedule-link" href="#schedule-form">schedule your appointment</a>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP + REVIEWS -->
+  <section class="beaumont-section beaumont-proof">
+    <div class="beaumont-container">
+      <div class="beaumont-proof__grid">
+
+        <div class="beaumont-map-card">
+          <div class="beaumont-map-card__header">
+            <h3>Visit Our Beaumont Office</h3>
+            <p>Conveniently located for patients and families in Beaumont, TX.</p>
+          </div>
+          <div class="beaumont-map-frame">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13806.099902311684!2d-94.15431663137207!3d30.107788011026106!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8639336bc3965a31%3A0x48709f27efdd7742!2sLovett%20Dental%20Beaumont!5e0!3m2!1sen!2smk!4v1774884482185!5m2!1sen!2smk"
+              title="Lovett Dental Beaumont map"
+              loading="lazy"
+              allowfullscreen=""
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+
+        <div class="beaumont-review-card">
+          <div class="beaumont-review-card__header">
+            <h3>See What Our Patients Say About Us</h3>
+            <p>Real feedback from patients who trust Lovett Dental Beaumont with their smiles.</p>
+          </div>
+
+          <div class="beaumont-review-slider">
+            <div class="beaumont-review active">
+              <div class="beaumont-review__stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="beaumont-review__text">
+                The entire team made me feel comfortable from the moment I walked in. They explained everything clearly and made my visit easy and stress-free.
+              </p>
+              <div class="beaumont-review__meta">5.0 - Sarah M.</div>
+            </div>
+
+            <div class="beaumont-review">
+              <div class="beaumont-review__stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="beaumont-review__text">
+                I brought my kids in for checkups and the staff was incredibly patient and kind. It is not always easy finding a dental office that is great with families, but this one really is.
+              </p>
+              <div class="beaumont-review__meta">5.0 - James R.</div>
+            </div>
+
+            <div class="beaumont-review">
+              <div class="beaumont-review__stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="beaumont-review__text">
+                Very friendly front desk, clean office, and the dentist took time to answer all of my questions. I appreciated how thorough and welcoming everyone was.
+              </p>
+              <div class="beaumont-review__meta">5.0 - Emily T.</div>
+            </div>
+
+            <div class="beaumont-review">
+              <div class="beaumont-review__stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="beaumont-review__text">
+                I needed dental work done quickly and they got me in fast. The care was gentle, professional, and the whole process felt organized from start to finish.
+              </p>
+              <div class="beaumont-review__meta">5.0 - Michael B.</div>
+            </div>
+
+            <div class="beaumont-review">
+              <div class="beaumont-review__stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="beaumont-review__text">
+                This office really cares about patients. They helped me understand my treatment options and made scheduling simple. I would absolutely recommend them.
+              </p>
+              <div class="beaumont-review__meta">5.0 - Ashley L.</div>
+            </div>
+
+            <div class="beaumont-review-controls">
+              <button type="button" id="prevReview" aria-label="Previous review">&#8592;</button>
+              <button type="button" id="nextReview" aria-label="Next review">&#8594;</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="beaumont-section beaumont-services" id="services">
+    <div class="beaumont-container">
+      <div class="beaumont-services__header">
+        <h2 class="beaumont-section-title">Our Services</h2>
+        <p class="beaumont-section-subtitle">
+          Explore the dental services available at Lovett Dental Beaumont.
+        </p>
+      </div>
+
+      <div class="beaumont-services__grid">
+        <details class="beaumont-service" id="service-general">
+          <summary>General Dentistry</summary>
+          <div class="beaumont-service__content">
+            <p class="beaumont-service__desc">General dentistry is focused on prevention, early detection, and treating common dental concerns to keep your teeth and gums healthy.</p>
+            <ul class="beaumont-service__meta">
+              <li><strong>Ideal for:</strong> routine checkups, ongoing maintenance, tooth pain, and cavity care.</li>
+              <li><strong>What it helps with:</strong> protecting enamel, managing decay, restoring function, and catching issues early.</li>
+            </ul>
+            <ul class="beaumont-service__list">
+              <li>Dental Exams</li>
+              <li>Teeth Cleanings</li>
+              <li>Digital X-Rays</li>
+              <li>Fluoride Treatments</li>
+              <li>Fillings</li>
+              <li>Tooth Extractions</li>
+              <li>Root Canal Therapy</li>
+              <li>Emergency Dental Care</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="beaumont-service" id="service-cosmetic">
+          <summary>Cosmetic Dentistry</summary>
+          <div class="beaumont-service__content">
+            <p class="beaumont-service__desc">Cosmetic dentistry improves the appearance of your smile by enhancing tooth color, shape, and overall symmetry while maintaining a natural look.</p>
+            <ul class="beaumont-service__meta">
+              <li><strong>Ideal for:</strong> stains, chips, minor gaps, uneven edges, or a smile you want to refresh.</li>
+              <li><strong>What it helps with:</strong> brighter, more uniform teeth and confidence in photos and everyday life.</li>
+            </ul>
+            <ul class="beaumont-service__list">
+              <li>Teeth Whitening</li>
+              <li>Porcelain Veneers</li>
+              <li>Dental Bonding</li>
+              <li>Smile Makeovers</li>
+              <li>Cosmetic Contouring</li>
+              <li>Tooth-Colored Restorations</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="beaumont-service" id="service-pediatric">
+          <summary>Pediatric Dentistry</summary>
+          <div class="beaumont-service__content">
+            <p class="beaumont-service__desc">Pediatric dentistry is tailored to children, with gentle care that helps kids feel comfortable while building strong habits for lifelong oral health.</p>
+            <ul class="beaumont-service__meta">
+              <li><strong>Ideal for:</strong> first dental visits, routine cleanings, cavity prevention, and kid-friendly checkups.</li>
+              <li><strong>What it helps with:</strong> protecting baby and permanent teeth, early monitoring, and age-appropriate treatment.</li>
+            </ul>
+            <ul class="beaumont-service__list">
+              <li>Children's Dental Exams</li>
+              <li>Preventive Cleanings</li>
+              <li>Fluoride &amp; Sealants</li>
+              <li>Cavity Care for Kids</li>
+              <li>Gentle Family Appointments</li>
+              <li>Early Smile Monitoring</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="beaumont-service" id="service-specialist">
+          <summary>Specialist Services</summary>
+          <div class="beaumont-service__content">
+            <p class="beaumont-service__desc">Specialist services support more complex dental needs, including advanced restorative care, surgical procedures, and bite alignment.</p>
+            <ul class="beaumont-service__meta">
+              <li><strong>Ideal for:</strong> missing teeth, advanced gum concerns, complex infections, bite alignment, or dental anxiety.</li>
+              <li><strong>What it helps with:</strong> a coordinated plan to restore comfort, function, and long-term oral health.</li>
+            </ul>
+            <ul class="beaumont-service__list">
+              <li>Orthodontics</li>
+              <li>Dental Implants</li>
+              <li>Oral Surgery</li>
+              <li>Periodontal Care</li>
+              <li>Endodontic Treatment</li>
+              <li>Sedation Dentistry</li>
+            </ul>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDULE -->
+  <section class="beaumont-section beaumont-schedule" id="schedule-appointment">
+    <div class="beaumont-container">
+      <div class="beaumont-schedule__header">
+        <h2 class="beaumont-section-title">Schedule an Appointment</h2>
+        <p class="beaumont-section-subtitle">Call or send a request and our team will help you find a time that works.</p>
+      </div>
+
+      <div class="beaumont-schedule__grid">
+        <div class="beaumont-card">
+          <div class="beaumont-card__header">
+            <h3>Request a Call Back</h3>
+            <p>Prefer we reach out? Share a few details and we'll contact you.</p>
+          </div>
+
+          <form class="beaumont-form" id="schedule-form" action="#" method="post">
+            <div class="beaumont-field">
+              <label for="patientName">Name</label>
+              <input id="patientName" name="name" type="text" autocomplete="name" required />
+            </div>
+
+            <div class="beaumont-field">
+              <label for="patientPhone">Phone</label>
+              <input id="patientPhone" name="phone" type="tel" autocomplete="tel" required />
+            </div>
+
+            <div class="beaumont-field">
+              <label for="patientMessage">How can we help?</label>
+              <textarea id="patientMessage" name="message" placeholder="New patient exam, tooth pain, cleaning, braces, etc."></textarea>
+            </div>
+
+            <button class="beaumont-btn beaumont-btn--primary" type="submit">Send Request</button>
+            <p class="beaumont-form__status" id="scheduleFormStatus" aria-live="polite"></p>
+            <p class="beaumont-form__fineprint">This form is a template. Connect it to your booking/CRM endpoint (or replace with an online scheduling link) before publishing.</p>
+          </form>
+        </div>
+
+        <div class="beaumont-card">
+          <div class="beaumont-card__header">
+            <h3>Contact Details</h3>
+            <p>Fastest way to book is by phone.</p>
+          </div>
+
+          <div class="beaumont-contact">
+            <div><strong>Phone:</strong> <a href="tel:4099248100">409-924-8100</a></div>
+            <div><strong>Location:</strong> 4105 Dowlen Rd STE A, Beaumont, TX 77706</div>
+            <div><strong>Hours:</strong> Open early, late &amp; Saturdays</div>
+            <a class="beaumont-btn beaumont-btn--light" href="tel:4099248100">Call to Schedule</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <script>
+    const reviews = document.querySelectorAll('.beaumont-review');
+    const prevBtn = document.getElementById('prevReview');
+    const nextBtn = document.getElementById('nextReview');
+    let currentReview = 0;
+    let reviewInterval;
+    const scheduleForm = document.getElementById('schedule-form');
+    const scheduleFormStatus = document.getElementById('scheduleFormStatus');
+
+    function showReview(index) {
+      reviews.forEach((review, i) => {
+        review.classList.toggle('active', i === index);
+      });
+    }
+
+    function nextReview() {
+      currentReview = (currentReview + 1) % reviews.length;
+      showReview(currentReview);
+    }
+
+    function prevReview() {
+      currentReview = (currentReview - 1 + reviews.length) % reviews.length;
+      showReview(currentReview);
+    }
+
+    function startAutoRotate() {
+      reviewInterval = setInterval(nextReview, 5000);
+    }
+
+    function resetAutoRotate() {
+      clearInterval(reviewInterval);
+      startAutoRotate();
+    }
+
+    nextBtn.addEventListener('click', () => {
+      nextReview();
+      resetAutoRotate();
+    });
+
+    prevBtn.addEventListener('click', () => {
+      prevReview();
+      resetAutoRotate();
+    });
+
+    if (scheduleForm && scheduleFormStatus) {
+      scheduleForm.addEventListener('submit', (event) => {
+        const action = (scheduleForm.getAttribute('action') || '').trim();
+        if (!action || action === '#') {
+          event.preventDefault();
+          scheduleFormStatus.textContent = 'Form submission is not connected yet. Replace the form action with your booking/CRM endpoint before publishing.';
+        }
+      });
+    }
+
+    function openServiceByHash() {
+      const hash = window.location.hash || '';
+      if (!hash.startsWith('#service-')) return;
+      const target = document.querySelector(hash);
+      if (!target || target.tagName !== 'DETAILS') return;
+      document.querySelectorAll('.beaumont-services details.beaumont-service').forEach((detail) => {
+        detail.open = detail === target;
+      });
+    }
+
+    window.addEventListener('hashchange', openServiceByHash);
+    openServiceByHash();
+
+    startAutoRotate();
+  </script>
+
+</body>
+</html>
